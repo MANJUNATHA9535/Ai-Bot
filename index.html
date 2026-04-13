@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Interview Preparation Bot</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Interview Preparation Bot</h1>
+            <button id="theme-toggle" class="theme-toggle">🌙</button>
+        </header>
+        
+        <section id="home" class="section active">
+            <div class="intro">
+                <h2>Welcome to Your Interview Coach</h2>
+                <p>Practice for your next interview with AI-generated questions and instant feedback. Enter a topic to get started!</p>
+                <input type="text" id="topic-input" placeholder="e.g., Data Structures, Machine Learning, JavaScript">
+                <button id="generate-btn" class="btn primary">Generate Question</button>
+            </div>
+        </section>
+        
+        <section id="interview" class="section">
+            <div class="question-section">
+                <h3>Interview Question:</h3>
+                <p id="question-text">Enter a topic and click Generate Question to begin.</p>
+            </div>
+            
+            <div class="answer-section">
+                <h3>Your Answer:</h3>
+                <textarea id="answer-input" placeholder="Type your answer here..."></textarea>
+                <button id="submit-btn" class="btn primary">Submit Answer</button>
+            </div>
+            
+            <div id="loading" class="loading hidden">
+                <div class="spinner"></div>
+                <p>Evaluating your answer...</p>
+            </div>
+            
+            <div id="feedback-section" class="feedback-section hidden">
+                <h3>Feedback:</h3>
+                <p id="feedback-text"></p>
+                <div class="score">
+                    <span>Score: </span><span id="score-value"></span>/10
+                </div>
+                <button id="next-btn" class="btn secondary">Next Question</button>
+            </div>
+        </section>
+        
+        <section id="history" class="section">
+            <h3>Conversation History</h3>
+            <div id="history-list"></div>
+        </section>
+        
+        <nav class="nav">
+            <button class="nav-btn active" data-section="home">Home</button>
+            <button class="nav-btn" data-section="interview">Interview</button>
+            <button class="nav-btn" data-section="history">History</button>
+        </nav>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
